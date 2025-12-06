@@ -1,0 +1,33 @@
+## Build folders
+/bin/
+/obj/
+
+## Visual Studio
+/.vs/
+
+## User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Logs
+*.log
+
+## NuGet
+*.nupkg
+packages/
+**/packages/*
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## VS Code
+.vscode/
+
+## Other
+Thumbs.db
+ehthumbs.db
+Desktop.ini
